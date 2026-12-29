@@ -27,11 +27,9 @@ pip install -r requirements.txt
 python main.py
 
 ## 实验调试记录
-
 1. 开发调试阶段遇到输出不稳定、JSON 解析、Pydantic 校验失败等问题，代码增加了文本清洗、字段默认兜底容错逻辑。
 2. Git 命令行推送受网络影响失败，网页上传压缩包首次出现 400 错误，重试后提交成功。
 3. 工程内附带全部运行截图、异常日志，作为实验佐证。
 
 ## 仓库地址
-
 https://github.com/SamirXueFCIPS/delivery-followup-agent
